@@ -1,0 +1,8 @@
+export interface Profile {
+  id: string | number;
+  name: string;
+  email: string;
+  phone: string;
+  address?: string;
+  dob?: string;
+}
