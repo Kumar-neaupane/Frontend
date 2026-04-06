@@ -28,6 +28,7 @@ npm run build
 ## Notes
 
 - Forms are built with `react-hook-form`.
+- Used shadcn `Input`, `Button`, `Form`, `card`, components as required.
 - API calls use `axios`.
 - Unauthorized users are sent back to login.
 - The dashboard shows loading, error, and empty states.
